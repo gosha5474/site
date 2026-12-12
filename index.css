@@ -1,0 +1,47 @@
+body {
+    background-color: powderblue;
+}
+.Glheader{
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 15px ;
+    justify-content: center;
+    
+}
+.header {
+    background-color: aliceblue;
+    display: flex;
+    justify-content: flex-end;
+    background-color: #fff;
+    border-radius: 3px;
+    width: 800px;
+    height: 30px;
+}
+.Glcatologe{
+    display: flex;
+    align-items: center;
+    
+}
+.cataloge {
+    background-color: aliceblue;
+    border-radius: 3px;
+    width: 540px;
+    height: 400px;
+    display: flex;
+    align-items: flex-end;
+    
+
+}
+.difference{
+        display: flex;
+        flex-direction: column;
+        margin: 20px;
+        gap: 10px;
+        align-items: center;
+        margin-left: 170px;
+}
+.offers{
+    display:flex;
+    align-items: center;
+    
+}
